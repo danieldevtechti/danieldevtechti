@@ -4,7 +4,7 @@ Estudante de Ciência da Computação e desenvolvedor em formação. Tenho foco 
 
 - 🎓 Cursando **Ciência da Computação** (UniAmérica Descomplica) e formado pelo **IFBA**.
 - 💻 Tecnologias principais: **HTML5, CSS3, JavaScript e Python**.
-- 🎯 Objetivo: Oportunidades profissionais em regime **100% Remoto (Home Office)**.
+- 🎯 Objetivo: Oportunidades profissionais.
 
 ---
 
