@@ -1,18 +1,15 @@
-### Olá, eu sou o Daniel 👋
+### Olá, eu sou o Daniel Oliveira 👋
 
-Estudante de Ciência da Computação e desenvolvedor em formação. Tenho foco em criar soluções web limpas e funcionais, buscando sempre aprender novas tecnologias e evoluir na área de programação.
+Estudante de **Ciência da Computação** (UniAmérica Descomplica) em Salvador, BA. Foco em desenvolvimento **Front-End**, criação de landing pages rápidas e responsivas, e projetos em Python e Unity.
 
-- 🎓 Cursando **Ciência da Computação** (UniAmérica Descomplica) e formado pelo **IFBA**.
-- 💻 Tecnologias principais: **HTML5, CSS3, JavaScript e Python**.
-- 🎯 Objetivo: Oportunidades profissionais.
+- 🌐 **Portfólio (15 projetos publicados):** [danieldevtech.netlify.app](https://danieldevtech.netlify.app)
+- 💼 **LinkedIn:** [linkedin.com/in/daniel-oliveira-dos-santos-junior-9a655a346](https://www.linkedin.com/in/daniel-oliveira-dos-santos-junior-9a655a346/)
+- 📸 **Instagram:** [@daniel.devtech](https://www.instagram.com/daniel.devtech/)
+- 💬 **WhatsApp:** [Falar comigo](https://wa.me/5571987564841)
 
----
+#### Tecnologias & Ferramentas
+`HTML5` `CSS3` `JavaScript` `Git` `GitHub` `Netlify` `VS Code` `Python`
 
-### 📊 Meus Projetos em Destaque:
-* **[Lista de Tarefas Inteligente](https://github.com/danieldevtechti/projeto-todo-list):** App web interativo com salvamento local (LocalStorage).
-* **[Consulta de Clima](https://github.com/danieldevtechti/projeto-clima):** Aplicação que consome API pública de meteorologia em tempo real.
-* **[Landing Page Pessoal](https://github.com/danieldevtechti/projeto-landing-page):** Site de portfólio desenvolvido com HTML e CSS.
-
----
-📫 **Como falar comigo:**
-* E-mail profissional: daniel.devtechti@gmail.com 
+#### Projetos em destaque
+- **Portfólio Comercial (15 nichos):** landing pages responsivas publicadas no Netlify para negócios locais (saúde, jurídico, automotivo, estética, comércio e serviços).
+- **Aplicações Front-End & APIs:** projetos de consumo de API e interatividade em JavaScript puro.
